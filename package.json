@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 {
   "dependencies": {
     "aws-sdk": "^2.1600.0",
@@ -22,3 +23,29 @@
   "author": "",
   "license": "ISC"
 }
+=======
+{
+  "dependencies": {
+    "aws-sdk": "^2.1600.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.9",
+    "express": "^4.18.3",
+    "jquery": "^3.7.1",
+    "mongodb": "^6.5.0",
+    "mongoose": "^8.2.1",
+    "multer": "^1.4.5-lts.1",
+    "nodemailer": "^6.9.13"
+  },
+  "name": "yoga_class_planner",
+  "description": "",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
+>>>>>>> f38bfea4106c41aae8f4e62f2537f2f067860920
